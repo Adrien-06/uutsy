@@ -69,3 +69,25 @@ The Uutsy scratcher sofa, on Amazon. #uutsy #catsofinstagram #catzoomies #cathum
 ## 2027-01-30
 The goal was to move less. He has not moved since. 🏆 Did you keep yours? 👇
 The Uutsy scratcher sofa, on Amazon. #uutsy #catsofinstagram #orangecat #newyear #cathumor
+
+# Reels (12:15 New York, days without an image post)
+
+## 2026-12-30 (social/2026-12-27/reel.mp4)
+He has expensive taste. Just not yours. 😼 Whose couch is it really at your place? 👇
+#uutsy #catsofinstagram #cathumor #catparents #catfurniture
+
+## 2027-01-07
+One couch, two cats, zero diplomacy. 😾 Do yours share, or do you buy everything twice? 👇
+#uutsy #catsofinstagram #cathumor #multicathousehold #catlover
+
+## 2027-01-13
+A full day at the office. 💼 What is on your cat's schedule today? 👇
+#uutsy #catsofinstagram #tabbycat #cathumor #catlife
+
+## 2027-01-19
+He paid for nothing and owns everything. 👑 What did your cat claim the minute it arrived? 👇
+#uutsy #catsofinstagram #cathumor #catparents #catfurniture
+
+## 2027-01-25
+Official nap rankings. No appeals. 🏆 Which one is your cat right now? 👇
+#uutsy #catsofinstagram #tabbycat #catnap #cathumor
